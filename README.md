@@ -1,4 +1,12 @@
-# Alerte Telegram – places Duo du Trail des Crêtes
+# Trail des Crêtes — Duo slot alert
+
+Telegram bot that watches the registration page of a trail race and posts a message to a group
+when the number of remaining Duo team slots drops below a threshold. Runs on GitHub Actions and a
+Cloudflare Worker. Setup instructions below are in French.
+
+---
+
+## Alerte Telegram – places Duo du Trail des Crêtes
 
 Toutes les 5 minutes, GitHub Actions ouvre la [page d'inscription](https://forms.registration4all.com/EventRegistration/Register_Sport_Event.aspx?EventID=233725&RORG=LSCAL),
 lit le nombre de **duos** (équipes) restants au **Trail des Crêtes 65 km en Duo** et poste un message dans le groupe Telegram :
